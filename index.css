@@ -1,0 +1,108 @@
+* {
+  margin: 0;
+  padding: 0;
+  box-sizing: border-box;
+}
+
+body {
+  font-family: 'Segoe UI', Tahoma, Geneva, Verdana, sans-serif;
+  min-height: 100vh;
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  justify-content: center;
+  background: white;
+  padding: 20px;
+}
+
+/* Title */
+h3 {
+  font-size: 1.6rem;
+  margin-bottom: 25px;
+  color: #1e293b;
+  text-align: center;
+}
+
+/* Numbers */
+label {
+  font-size: 2.2rem;
+  font-weight: bold;
+  margin: 10px;
+  display: inline-block;
+  min-width: 45px;
+  text-align: center;
+}
+
+#out1 {
+  color: #dc2626;
+}
+
+#out2 {
+  color: #84cc16;
+}
+
+#out3 {
+  color: #2563eb;
+}
+
+/* Input */
+input[type="number"] {
+  margin-top: 20px;
+  padding: 12px;
+  width: 100%;
+  max-width: 280px;
+  text-align: center;
+  font-size: 1rem;
+  border: 2px solid #3b82f6;
+  border-radius: 8px;
+}
+
+/* Button */
+button {
+  margin-top: 15px;
+  padding: 10px 25px;
+  font-size: 1rem;
+  border-radius: 8px;
+  border: 2px solid #1e3a8a;
+  background: white;
+  color: #1e3a8a;
+  cursor: pointer;
+}
+
+button:hover {
+  background: #1e3a8a;
+  color: white;
+}
+
+/* Message */
+#out_final {
+  margin-top: 20px;
+  font-size: 1.1rem;
+  text-align: center;
+  color: #1e293b;
+}
+
+/* 📱 MOBILE OPTIMIZATION */
+@media (max-width: 480px) {
+
+  h3 {
+    font-size: 1.3rem;
+  }
+
+  label {
+    font-size: 1.8rem;
+    /* smaller numbers */
+    margin: 6px;
+  }
+
+  input[type="number"] {
+    font-size: 0.95rem;
+    padding: 10px;
+  }
+
+  button {
+    width: 100%;
+    max-width: 280px;
+    font-size: 1rem;
+  }
+}
